@@ -3,12 +3,40 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
+  <title>Gemini CLI</title>
   <link href='/style.css' rel='stylesheet'>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Source+Code+Pro:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
+  <div class="container">
+    <div class="card">
+      <div class="card-header">
+        <span class="icon">&#x1F409;</span>
+        <h1 class="card-title">Gemini CLI</h1>
+      </div>
+      <div class="card-body">
+        <p class="version">v0.36.0</p>
+      </div>
+    </div>
+    <button id="terminal-btn" class="terminal-button">Open Terminal</button>
+  </div>
+
+  <div id="terminal" class="terminal hidden">
+    <div class="terminal-header">
+      <div class="terminal-buttons">
+        <span class="terminal-button red"></span>
+        <span class="terminal-button yellow"></span>
+        <span class="terminal-button green"></span>
+      </div>
+      <div class="terminal-title">bash</div>
+    </div>
+    <div class="terminal-body">
+      <p class="terminal-text"></p>
+    </div>
+  </div>
+
   <script defer type="text/javascript" src="/main.js"></script>
 </body>
 </html>
